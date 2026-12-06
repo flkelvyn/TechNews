@@ -4,6 +4,7 @@
     padding: 0;
 }
 
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f8fafc;
@@ -75,7 +76,7 @@ header nav a:hover {
     background-color: #0ea5e9;
 }
 
-/* 5. Grade de Notícias */
+/* Grade de Notícias */
 .noticia {
     padding: 40px 20px;
     max-width: 1200px;
@@ -163,7 +164,7 @@ form {
     border-radius: 4px;
 }
 
-/* Rodapé */
+/* parte de baixo */
 footer {
     text-align: center;
     background-color: #0f172a;
@@ -172,7 +173,10 @@ footer {
     margin-top: 40px;
 }
 
-/* 6. Responsividade (@media queries) */
+
+
+
+/* Responsividade  */
 @media (max-width: 768px) {
     header {
         flex-direction: column;
